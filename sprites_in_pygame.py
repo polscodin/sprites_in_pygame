@@ -48,12 +48,13 @@ def start_game():
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 pygame.quit()
+
+
         keypressed = pygame.key.get_pressed()
         rocket1.update(keypressed)
         spacebg = pygame.image.load("spacebg.png")
-        screen.blit(spacebg)
+        screen.blit(spacebg,(0,0))
         sprites.draw(screen)
-        pygame.display.update()
         
         #update the display
         pygame.display.update()
